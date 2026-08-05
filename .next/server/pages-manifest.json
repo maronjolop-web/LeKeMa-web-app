@@ -1,0 +1,11 @@
+{
+  "/": "pages/index.html",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
+  "/leaderboard": "pages/leaderboard.html",
+  "/lessons/[id]": "pages/lessons/[id].html",
+  "/login": "pages/login.html",
+  "/quiz/[id]": "pages/quiz/[id].html",
+  "/404": "pages/404.html"
+}

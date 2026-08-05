@@ -1,0 +1,5 @@
+{
+  "/lessons/[id]": [
+    "static/chunks/pages/lessons/[id].js"
+  ]
+}

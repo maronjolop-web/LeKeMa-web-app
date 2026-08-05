@@ -1,0 +1,15 @@
+{"timestamp":"00:00:04.493","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:04.497","source":"Server","level":"LOG","message":"✓ Generated AGENTS.md and CLAUDE.md for AI agents. Set `agentRules: false` in next.config to disable."}
+{"timestamp":"00:00:31.142","source":"Server","level":"ERROR","message":"Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.\nLearn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor"}
+{"timestamp":"00:00:31.144","source":"Server","level":"ERROR","message":"⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.\nLearn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor"}
+{"timestamp":"00:00:31.149","source":"Server","level":"ERROR","message":"⨯ Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.\nLearn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor"}
+{"timestamp":"00:00:32.128","source":"Browser","level":"ERROR","message":"Uncaught Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.\nLearn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor"}
+{"timestamp":"00:00:32.130","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: Invalid <Link> with <a> child. Please remove <a> or use <Link legacyBehavior>.\\nLearn more: https://nextjs.org/docs/messages/invalid-new-link-with-extra-anchor\\u001b[39m\""}
+{"timestamp":"00:01:06.232","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:01:06.261","source":"Server","level":"LOG","message":"✓ Compiled in 251ms"}
+{"timestamp":"00:08:59.178","source":"Server","level":"LOG","message":"✓ Compiled in 208ms"}
+{"timestamp":"00:21:52.225","source":"Server","level":"LOG","message":"✓ Compiled in 736ms"}
+{"timestamp":"00:21:52.247","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./pages/_app.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:21:52.343","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./pages/_app.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:21:52.700","source":"Browser","level":"LOG","message":"Refreshing page data due to server-side change"}
+{"timestamp":"00:23:20.446","source":"Server","level":"LOG","message":"✓ Compiled in 159ms"}

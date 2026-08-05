@@ -1,0 +1,30 @@
+{
+  "pages": {
+    "/_app": [
+      "static/chunks/05hd9430jn7fw.js",
+      "static/chunks/1emyeuep-i0kv.js",
+      "static/chunks/1vwklmg15c3_d.js",
+      "static/chunks/2ybvvlwe2uxua.js",
+      "static/chunks/2gyk0bxf3a986.css",
+      "static/chunks/turbopack-29k72cqbar_vl.js"
+    ],
+    "/_error": [
+      "static/chunks/3oycn39ju4426.js",
+      "static/chunks/1emyeuep-i0kv.js",
+      "static/chunks/1vwklmg15c3_d.js",
+      "static/chunks/2ybvvlwe2uxua.js",
+      "static/chunks/turbopack-32ppxw6br1qwg.js"
+    ]
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/dMlr1UQWmfN-fv5wx3GyT/_buildManifest.js",
+    "static/dMlr1UQWmfN-fv5wx3GyT/_ssgManifest.js",
+    "static/dMlr1UQWmfN-fv5wx3GyT/_clientMiddlewareManifest.js"
+  ],
+  "rootMainFiles": [],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {},
+  "chunkLoadingGlobal": "TURBOPACK"
+}
