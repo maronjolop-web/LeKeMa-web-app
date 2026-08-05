@@ -10,15 +10,15 @@ export default function Navbar(){
     <nav className="nav">
       <div className="brand">LeKeMa</div>
       <div className="links">
-        <Link href="/"><a>{t('nav.home')}</a></Link>
-        <Link href="/lessons/atoms"><a>{t('nav.lessons')}</a></Link>
-        <Link href="/leaderboard"><a>{t('nav.leaderboard')}</a></Link>
+        <Link href="/">{t('nav.home')}</Link>
+        <Link href="/lessons/atoms">{t('nav.lessons')}</Link>
+        <Link href="/leaderboard">{t('nav.leaderboard')}</Link>
         <select value={locale} onChange={e=>setLocale(e.target.value)}>
           <option value="en">EN</option>
           <option value="tl">Fil</option>
           <option value="hil">HIL</option>
         </select>
-        {user ? <span className="user">{user.name}</span> : <Link href="/login"><a className="btn small">{t('nav.login')}</a></Link>}
+        {user ? <span className="user">{user.name}</span> : <Link href="/login" className="btn small">{t('nav.login')}</Link>}
       </div>
     </nav>
   )

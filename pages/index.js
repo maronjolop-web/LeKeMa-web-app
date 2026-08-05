@@ -15,8 +15,8 @@ export default function Home() {
         <h1 className="neon">LeKeMa — Learn Kemia</h1>
         <p className="lead">{t('home.tagline')}</p>
         <div className="actions">
-          <Link href="/lessons/atoms"><a className="btn">{t('home.startLearning')}</a></Link>
-          <Link href="/quiz/1"><a className="btn ghost">{t('home.takeQuiz')}</a></Link>
+          <Link href="/lessons/atoms" className="btn">{t('home.startLearning')}</Link>
+          <Link href="/quiz/1" className="btn ghost">{t('home.takeQuiz')}</Link>
         </div>
       </header>
 
@@ -25,13 +25,13 @@ export default function Home() {
           <article key={l.id} className="card">
             <h3>{t(l.titleKey)}</h3>
             <p>{t('lessons.commonDesc')}</p>
-            <Link href={`/lessons/${l.id}`}><a className="btn small">{t('home.open')}</a></Link>
+            <Link href={`/lessons/${l.id}`} className="btn small">{t('home.open')}</Link>
           </article>
         ))}
       </section>
 
       <footer className="footer">
-        <Link href="/leaderboard"><a>{t('home.leaderboard')}</a></Link>
+        <Link href="/leaderboard">{t('home.leaderboard')}</Link>
       </footer>
     </main>
   )
