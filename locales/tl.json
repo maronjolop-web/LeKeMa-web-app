@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "Makabagong interaktibong pag-aaral ng kimika.", "startLearning": "Magsimula", "takeQuiz": "Kumuha ng Pagsusulit", "open": "Buksan", "leaderboard": "Leaderboard" },
+  "nav": { "home": "Bahay", "lessons": "Aralin", "leaderboard": "Leaderboard", "login": "Mag-login" },
+  "login": { "title": "Mag-sign In", "username": "Pangalan", "signIn": "Mag-sign in" },
+  "lessons": { "atoms": { "title": "Atomo at Molekula" }, "periodic": { "title": "Periodic Table" }, "commonDesc": "Maikling interaktibong aralin." },
+  "elements": { "H": "Hydrogen — pinakamagaan", "O": "Oxygen — sumusuporta sa pagsunog", "C": "Carbon — base ng organikong kimika", "N": "Nitrogen — karaniwang gas sa atmospera" },
+  "quiz": { "noQuiz": "Walang quiz." },
+  "leaderboard": { "title": "Leaderboard" }
+}

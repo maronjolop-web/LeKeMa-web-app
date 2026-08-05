@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "Modern nga interaktibo nga pagtuon sang kimika.", "startLearning": "Sugdi", "takeQuiz": "Kuhaa ang Quiz", "open": "Buksan", "leaderboard": "Leaderboard" },
+  "nav": { "home": "Balay", "lessons": "Leccion", "leaderboard": "Leaderboard", "login": "Login" },
+  "login": { "title": "Mag-login", "username": "Ngaran", "signIn": "Login" },
+  "lessons": { "atoms": { "title": "Atoms kag Molecules" }, "periodic": { "title": "Periodic Table" }, "commonDesc": "Mabungahon nga interaktibo nga leksiyon." },
+  "elements": { "H": "Hydrogen — pinaka-magaan nga elemento", "O": "Oxygen — naga-suporta sang pagkasunog", "C": "Carbon — base sang organiko nga kimika", "N": "Nitrogen — kasagarang gas sa kalibutan" },
+  "quiz": { "noQuiz": "Wala sang quiz." },
+  "leaderboard": { "title": "Leaderboard" }
+}

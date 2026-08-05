@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "Modern, interactive chemistry learning.", "startLearning": "Start Learning", "takeQuiz": "Take a Quiz", "open": "Open", "leaderboard": "Leaderboard" },
+  "nav": { "home": "Home", "lessons": "Lessons", "leaderboard": "Leaderboard", "login": "Login" },
+  "login": { "title": "Sign In", "username": "Name", "signIn": "Sign in" },
+  "lessons": { "atoms": { "title": "Atoms & Molecules" }, "periodic": { "title": "Periodic Table" }, "commonDesc": "Short interactive lessons with examples." },
+  "elements": { "H": "Hydrogen — lightest element", "O": "Oxygen — supports combustion", "C": "Carbon — basis of organic chemistry", "N": "Nitrogen — common atmospheric gas" },
+  "quiz": { "noQuiz": "No quiz found." },
+  "leaderboard": { "title": "Leaderboard" }
+}
