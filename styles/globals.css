@@ -107,9 +107,6 @@ body{
 .theme-toggle{display:flex;gap:0.5rem}
 .theme-btn{flex:1;padding:0.5rem;border-radius:6px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;font-weight:600;transition:all 0.2s}
 .theme-btn.active{background:var(--green);color:#000;border-color:var(--green)}
-@media(max-width:900px){
-  .desktop-links{display:none}
-}
 .page input, .page textarea, .page select{padding:0.5rem;border-radius:6px;border:1px solid var(--border);background:var(--input-bg);color:var(--dark);margin:0.25rem 0}
 .page a{color:#0a6a3e}
 [data-theme="dark"] .page a{color:#2ecc71}
@@ -178,4 +175,4 @@ body{
 .profile-form input,.profile-form select{width:100%;padding:0.5rem;border-radius:6px;border:1px solid var(--border);background:var(--input-bg);color:var(--dark)}
 .profile-divider{height:1px;background:var(--border);margin:1rem 0}
 .profile-link{display:inline-flex;align-items:center}
-@media(max-width:600px){.hero{padding:2rem}.nav{flex-direction:column;align-items:flex-start}.home-actions{flex-direction:column;align-items:stretch}.action-btn{text-align:center}.admin-tabs{flex-direction:column}.edit-form{flex-direction:column}.edit-form input,.edit-form select{width:100%}}
+@media(max-width:600px){.hero{padding:2rem}.home-actions{flex-direction:column;align-items:stretch}.action-btn{text-align:center}.admin-tabs{flex-direction:column}.edit-form{flex-direction:column}.edit-form input,.edit-form select{width:100%}}

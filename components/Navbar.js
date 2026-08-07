@@ -38,28 +38,6 @@ export default function Navbar(){
     <nav className="nav">
       <div className="brand">LeKeMa</div>
 
-      {/* Desktop links */}
-      <div className="links desktop-links">
-        <Link href="/">{t('nav.home')}</Link>
-        <Link href="/lessons/atoms">{t('nav.lessons')}</Link>
-        <Link href="/classrooms">Classrooms</Link>
-        <Link href="/members">Members</Link>
-        <Link href="/leaderboard">{t('nav.leaderboard')}</Link>
-        <Link href="/message-admin">💬 Message Admin</Link>
-        {user && user.role === 'admin' && <Link href="/admin">🛡️ Admin</Link>}
-        <select value={locale} onChange={e=>setLocale(e.target.value)}>
-          {languages.map(l => <option key={l.code} value={l.code}>{l.label}</option>)}
-        </select>
-        {user ? (
-          <>
-            <Link href="/profile" className="profile-link">
-              {avatar ? <img src={avatar} className="avatar-sm" alt="profile" /> : <span className="avatar-sm avatar-placeholder">{user.name?.[0]?.toUpperCase() || 'U'}</span>}
-            </Link>
-            <button className="btn ghost small" onClick={logout}>Logout</button>
-          </>
-        ) : <Link href="/login" className="btn small">{t('nav.login')}</Link>}
-      </div>
-
       {/* Toggle bar button */}
       <button className="hamburger" onClick={() => setOpen(!open)} aria-label="Menu">
         <span></span>
