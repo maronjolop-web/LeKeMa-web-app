@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "Aprendizaje de química moderno e interactivo.", "startLearning": "Empezar a aprender", "takeQuiz": "Hacer un cuestionario", "open": "Abrir", "leaderboard": "Clasificación" },
+  "nav": { "home": "Inicio", "lessons": "Lecciones", "leaderboard": "Clasificación", "login": "Iniciar sesión" },
+  "login": { "title": "Iniciar sesión", "username": "Nombre", "signIn": "Iniciar sesión" },
+  "lessons": { "atoms": { "title": "Átomos y Moléculas" }, "periodic": { "title": "Tabla Periódica" }, "commonDesc": "Lecciones interactivas cortas con ejemplos." },
+  "elements": { "H": "Hidrógeno — elemento más ligero", "O": "Oxígeno — soporta la combustión", "C": "Carbono — base de la química orgánica", "N": "Nitrógeno — gas atmosférico común" },
+  "quiz": { "noQuiz": "No se encontró ningún cuestionario." },
+  "leaderboard": { "title": "Clasificación" }
+}

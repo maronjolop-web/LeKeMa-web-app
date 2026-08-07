@@ -2,8 +2,12 @@
   "/": "pages/index.js",
   "/_app": "pages/_app.js",
   "/_document": "pages/_document.js",
-  "/_error": "pages/_error.js",
+  "/admin": "pages/admin.js",
+  "/classrooms": "pages/classrooms.js",
   "/leaderboard": "pages/leaderboard.js",
   "/lessons/[id]": "pages/lessons/[id].js",
-  "/login": "pages/login.js"
+  "/login": "pages/login.js",
+  "/members": "pages/members.js",
+  "/message-admin": "pages/message-admin.js",
+  "/profile": "pages/profile.js"
 }

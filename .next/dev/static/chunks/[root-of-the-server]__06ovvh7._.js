@@ -168,6 +168,8 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 "use strict";
 
 __turbopack_context__.s([
+    "AuthContext",
+    ()=>AuthContext,
     "I18nContext",
     ()=>I18nContext,
     "default",
@@ -186,6 +188,16 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 const I18nContext = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["createContext"])();
+const AuthContext = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["createContext"])();
+function loadCurrentUser() {
+    if ("TURBOPACK compile-time falsy", 0) //TURBOPACK unreachable
+    ;
+    try {
+        return JSON.parse(localStorage.getItem('le_kema_user') || 'null');
+    } catch  {
+        return null;
+    }
+}
 function MyApp({ Component, pageProps }) {
     _s();
     const [locale, setLocale] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useState"])('en');
@@ -203,26 +215,59 @@ function MyApp({ Component, pageProps }) {
         }
         return cur;
     };
+    const [user, setUser] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useState"])({
+        "MyApp.useState": ()=>loadCurrentUser()
+    }["MyApp.useState"]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "MyApp.useEffect": ()=>{
+            const handler = {
+                "MyApp.useEffect.handler": ()=>setUser(loadCurrentUser())
+            }["MyApp.useEffect.handler"];
+            window.addEventListener('storage', handler);
+            return ({
+                "MyApp.useEffect": ()=>window.removeEventListener('storage', handler)
+            })["MyApp.useEffect"];
+        }
+    }["MyApp.useEffect"], []);
+    const login = (u)=>{
+        localStorage.setItem('le_kema_user', JSON.stringify(u));
+        setUser(u);
+    };
+    const logout = ()=>{
+        localStorage.removeItem('le_kema_user');
+        setUser(null);
+    };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(I18nContext.Provider, {
         value: {
             locale,
             setLocale,
             t
         },
-        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Component, {
-            ...pageProps
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(AuthContext.Provider, {
+            value: {
+                user,
+                login,
+                logout
+            },
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Component, {
+                ...pageProps
+            }, void 0, false, {
+                fileName: "[project]/pages/_app.js",
+                lineNumber: 43,
+                columnNumber: 9
+            }, this)
         }, void 0, false, {
             fileName: "[project]/pages/_app.js",
-            lineNumber: 25,
+            lineNumber: 42,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/pages/_app.js",
-        lineNumber: 24,
+        lineNumber: 41,
         columnNumber: 5
     }, this);
 }
-_s(MyApp, "hjL1XJO2d1krOhdPXwMe9lERSvk=");
+_s(MyApp, "F39GJF/hOaw1O8Siaqlbe0ZE0XM=");
 _c = MyApp;
 const __TURBOPACK__default__export__ = MyApp;
 var _c;

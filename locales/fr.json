@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "Apprentissage de la chimie moderne et interactif.", "startLearning": "Commencer à apprendre", "takeQuiz": "Faire un quiz", "open": "Ouvrir", "leaderboard": "Classement" },
+  "nav": { "home": "Accueil", "lessons": "Leçons", "leaderboard": "Classement", "login": "Connexion" },
+  "login": { "title": "Se connecter", "username": "Nom", "signIn": "Se connecter" },
+  "lessons": { "atoms": { "title": "Atomes et Molécules" }, "periodic": { "title": "Tableau Périodique" }, "commonDesc": "Leçons interactives courtes avec exemples." },
+  "elements": { "H": "Hydrogène — élément le plus léger", "O": "Oxygène — soutient la combustion", "C": "Carbone — base de la chimie organique", "N": "Azote — gaz atmosphérique courant" },
+  "quiz": { "noQuiz": "Aucun quiz trouvé." },
+  "leaderboard": { "title": "Classement" }
+}

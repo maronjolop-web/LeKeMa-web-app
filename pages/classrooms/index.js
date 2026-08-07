@@ -70,7 +70,7 @@ export default function Classrooms(){
           </div>
         </div>
 
-        {error && <div style={{color:'#ffb4b4',marginTop:8}}>{error}</div>}
+        {error && <div style={{color:'#c0392b',marginTop:8}}>{error}</div>}
 
         <hr style={{margin:'12px 0'}} />
         <h3>Available classrooms</h3>

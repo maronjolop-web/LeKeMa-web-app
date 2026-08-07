@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "モダンでインタラクティブな化学学習。", "startLearning": "学習を始める", "takeQuiz": "クイズを受ける", "open": "開く", "leaderboard": "ランキング" },
+  "nav": { "home": "ホーム", "lessons": "レッスン", "leaderboard": "ランキング", "login": "ログイン" },
+  "login": { "title": "サインイン", "username": "名前", "signIn": "サインイン" },
+  "lessons": { "atoms": { "title": "原子と分子" }, "periodic": { "title": "周期表" }, "commonDesc": "例を使った短いインタラクティブなレッスン。" },
+  "elements": { "H": "水素 — 最も軽い元素", "O": "酸素 — 燃焼を支える", "C": "炭素 — 有機化学の基礎", "N": "窒素 — 一般的な大気ガス" },
+  "quiz": { "noQuiz": "クイズが見つかりません。" },
+  "leaderboard": { "title": "ランキング" }
+}

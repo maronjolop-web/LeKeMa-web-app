@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "现代互动式化学学习。", "startLearning": "开始学习", "takeQuiz": "参加测验", "open": "打开", "leaderboard": "排行榜" },
+  "nav": { "home": "首页", "lessons": "课程", "leaderboard": "排行榜", "login": "登录" },
+  "login": { "title": "登录", "username": "姓名", "signIn": "登录" },
+  "lessons": { "atoms": { "title": "原子与分子" }, "periodic": { "title": "元素周期表" }, "commonDesc": "带示例的简短互动课程。" },
+  "elements": { "H": "氢 — 最轻的元素", "O": "氧 — 支持燃烧", "C": "碳 — 有机化学的基础", "N": "氮 — 常见大气气体" },
+  "quiz": { "noQuiz": "未找到测验。" },
+  "leaderboard": { "title": "排行榜" }
+}

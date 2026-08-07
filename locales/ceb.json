@@ -1,0 +1,9 @@
+{
+  "home": { "tagline": "Moderno ug interaktibo nga pagkat-on sa kemistri.", "startLearning": "Sugdi Pagkat-on", "takeQuiz": "Pagkuha og Quiz", "open": "Ablihi", "leaderboard": "Leaderboard" },
+  "nav": { "home": "Balay", "lessons": "Mga Leksyon", "leaderboard": "Leaderboard", "login": "Log-in" },
+  "login": { "title": "Mag-log-in", "username": "Ngalan", "signIn": "Log-in" },
+  "lessons": { "atoms": { "title": "Atomo ug Molekula" }, "periodic": { "title": "Periodic Table" }, "commonDesc": "Mubo nga interaktibo nga mga leksyon nga adunay mga pananglitan." },
+  "elements": { "H": "Hydrogen — pinakagaan nga elemento", "O": "Oxygen — nagsuporta sa pagsunog", "C": "Carbon — base sa organikong kemistri", "N": "Nitrogen — kasagarang gas sa atmospera" },
+  "quiz": { "noQuiz": "Wala nakit-an nga quiz." },
+  "leaderboard": { "title": "Leaderboard" }
+}

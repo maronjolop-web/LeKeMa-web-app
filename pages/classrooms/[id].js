@@ -122,7 +122,7 @@ export default function Classroom(){
           {tab==='chat' && (
             <div>
               <h3>Chat</h3>
-              <div style={{maxHeight:300,overflow:'auto',background:'rgba(255,255,255,0.02)',padding:8,borderRadius:8}}>
+              <div style={{maxHeight:300,overflow:'auto',background:'#f8fcff',border:'1px solid rgba(26,26,46,0.1)',padding:8,borderRadius:8}}>
                 {chat.map(m=> <div key={m.id}><strong>{m.user}</strong>: {m.text}</div>)}
               </div>
               <div style={{marginTop:8}}>

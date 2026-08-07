@@ -6,8 +6,8 @@ __turbopack_load_page_chunks__("/", [
   "static/chunks/node_modules_next_link_09uu1er.js",
   "static/chunks/node_modules_react-dom_0kla17-._.js",
   "static/chunks/node_modules_1z0m79v._.js",
-  "static/chunks/[root-of-the-server]__05mo98i._.js",
+  "static/chunks/[root-of-the-server]__1zvpffd._.js",
   "static/chunks/styles_globals_1sjip1h.css",
   "static/chunks/pages_index_0du2_q-._.js",
-  "static/chunks/turbopack-pages_index_183je36._.js"
+  "static/chunks/turbopack-pages_index_00jy1-j._.js"
 ])
